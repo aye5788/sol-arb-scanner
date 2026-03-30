@@ -1,0 +1,4 @@
+summary_type,paper_trade_count,win_rate,weak_win_rate,fail_rate,false_trigger_rate,avg_entry_net_lamports,avg_exit_net_lamports,avg_decay_lamports,median_decay_lamports,avg_route_similarity_score,route_pair,avg_entry_size_sol
+OVERALL,2,0.0,0.0,0.0,1.0,50336.39,69252.0,18915.61,18915.61,0.1,,
+ROUTE,1,0.0,0.0,0.0,1.0,64973.38,60646.0,-4327.38,-4327.38,0.0,HumidiFi -> HumidiFi,1.0
+ROUTE,1,0.0,0.0,0.0,1.0,35699.4,77858.0,42158.6,42158.6,0.2,TesseraV -> GoonFi V2,0.5

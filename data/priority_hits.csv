@@ -1,0 +1,3 @@
+timestamp_utc,route_pair,size_sol,initial_profit_lamports,recheck_profit_lamports,net_estimated_lamports,survived_positive,net_estimated_positive,initial_forward_route_label,initial_reverse_route_label,recheck_forward_route_label,recheck_reverse_route_label,initial_profit_pct,recheck_profit_pct,decay_lamports,decay_pct_points
+2026-03-29T21:02:34.196100+00:00,GoonFi V2 -> HumidiFi,0.1,13774,10706,5706,True,True,GoonFi V2,HumidiFi,GoonFi V2,HumidiFi,0.00013774,0.00010706,-3068,-3.068e-05
+2026-03-29T21:02:35.352745+00:00,GoonFi V2 -> HumidiFi,0.5,53489,53071,48071,True,True,GoonFi V2,HumidiFi,GoonFi V2,HumidiFi,0.000106978,0.000106142,-418,-8.360000000000035e-07

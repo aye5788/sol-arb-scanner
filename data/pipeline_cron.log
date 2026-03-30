@@ -1,0 +1,665 @@
+
+Done.
+Saved: data/decision_features.parquet
+Saved: data/decision_features.csv
+Saved: data/route_watchlist.parquet
+Saved: data/route_watchlist.csv
+
+Top 20 decision features:
+                                              route_pair  forward_route_label  reverse_route_label  obs_count  unique_scan_count  hours_since_last_seen  survived_positive_rate  net_positive_rate  avg_net_estimated_lamports  median_net_estimated_lamports  max_net_estimated_lamports  std_net_estimated_lamports  cv_net_estimated  avg_decay_lamports  sizes_tested_count  best_size_sol  size_robustness_score  recent_24h_obs_count  recent_avg_net_estimated_lamports  net_trend_delta  confidence_score_v2 watchlist_tier candidate_status
+                                   TesseraV -> GoonFi V2                  NaN                  NaN          3                  3               6.987677                1.000000           1.000000                     37348.0                        37348.0                       52476                20892.232145          0.559394        22112.666667                   2            0.5                   0.50                     0                            37348.0              0.0             4.529868              A           RETEST
+                                    HumidiFi -> HumidiFi                  NaN                  NaN          2                  2               2.993605                1.000000           1.000000                     78046.0                        78046.0                       81701                 5168.950570          0.066230       -33739.500000                   2            1.0                   0.50                     0                            78046.0              0.0             5.159309              B          MONITOR
+                                      ZeroFi -> HumidiFi                  NaN                  NaN          2                  2               2.987837                1.000000           1.000000                     92987.5                        92987.5                      140664                67424.752906          0.725095        13950.000000                   2            0.5                   0.50                     0                            92987.5              0.0             5.152686              B          MONITOR
+                         GoonFi V2 -> AlphaQ -> HumidiFi                  NaN                  NaN          2                  2              18.611484                1.000000           1.000000                    103704.5                       103704.5                      106355                 3748.373047          0.036145        -5945.500000                   1            2.0                   0.25                     0                           103704.5              0.0             4.928503              B          MONITOR
+                                     GoonFi V2 -> Scorch                  NaN                  NaN          1                  1               2.987304                1.000000           1.000000                    169500.0                       169500.0                      169500                    0.000000          0.000000      -111022.000000                   1            2.0                   0.25                     0                           169500.0              0.0             4.425529              B          MONITOR
+                                     ZeroFi -> GoonFi V2                  NaN                  NaN          1                  1               2.993071                1.000000           1.000000                    183832.0                       183832.0                      183832                    0.000000          0.000000       -51070.000000                   1            2.0                   0.25                     0                           183832.0              0.0             4.425289              B          MONITOR
+                       HumidiFi -> AlphaQ -> PancakeSwap                  NaN                  NaN          1                  1               2.999442                1.000000           1.000000                    110241.0                       110241.0                      110241                    0.000000          0.000000        78712.000000                   1            1.0                   0.25                     0                           110241.0              0.0             4.425023              B          MONITOR
+                                    TesseraV -> HumidiFi                  NaN                  NaN          1                  1               6.993480                1.000000           1.000000                     53403.0                        53403.0                       53403                    0.000000          0.000000        46793.000000                   1            1.0                   0.25                     0                            53403.0              0.0             4.089760              B          MONITOR
+Scorch -> Manifest -> Manifest -> Aquifer -> PancakeSwap                  NaN                  NaN          1                  1               2.994142                1.000000           1.000000                     23765.0                        23765.0                       23765                    0.000000          0.000000       -13987.000000                   1            0.5                   0.25                     0                            23765.0              0.0             3.977279              B          MONITOR
+                          Scorch -> SolFi V2 -> TesseraV                  NaN                  NaN          1                  1               3.000054                1.000000           1.000000                     14848.0                        14848.0                       14848                    0.000000          0.000000         1554.000000                   1            0.5                   0.25                     0                            14848.0              0.0             3.913598              B          MONITOR
+                        GoonFi V2 -> Aquifer -> HumidiFi                  NaN                  NaN          1                  1               6.987141                1.000000           1.000000                     41641.0                        41641.0                       41641                    0.000000          0.000000       -40609.000000                   1            2.0                   0.25                     0                            41641.0              0.0             3.904124              B          MONITOR
+                                   HumidiFi -> GoonFi V2                  NaN                  NaN          3                  3               6.998768                0.666667           0.666667                     24864.0                        24864.0                       50020                32429.534933          1.304277         7799.333333                   3            0.5                   0.75                     0                            24864.0              0.0             3.453544              B          MONITOR
+                         HumidiFi -> AlphaQ -> GoonFi V2                  NaN                  NaN          1                  1              18.611996                1.000000           1.000000                     47572.0                        47572.0                       47572                    0.000000          0.000000       -51040.000000                   1            1.0                   0.25                     0                            47572.0              0.0             3.439520              B          MONITOR
+                                   HumidiFi -> Whirlpool                  NaN                  NaN          1                  1              18.624010                1.000000           1.000000                     23927.0                        23927.0                       23927                    0.000000          0.000000       -11186.000000                   1            0.5                   0.25                     0                            23927.0              0.0             3.387725              B          MONITOR
+                                     HumidiFi -> BisonFi                  NaN                  NaN          1                  1               2.998878                1.000000           1.000000                     22701.0                        22701.0                       22701                    0.000000          0.000000      -139571.000000                   1            2.0                   0.25                     0                            22701.0              0.0             3.219582              B          MONITOR
+                        BisonFi -> GoonFi V2 -> HumidiFi                  NaN                  NaN          1                  1              18.618280                1.000000           1.000000                     15138.0                        15138.0                       15138                    0.000000          0.000000         6359.000000                   1            0.5                   0.25                     0                            15138.0              0.0             3.176888              B          MONITOR
+         HumidiFi -> GoonFi V2 -> GoonFi V2 -> GoonFi V2                  NaN                  NaN          2                  2               6.994027                1.000000           0.500000                     18941.0                        18941.0                       38193                27226.439503          1.437434         1391.500000                   2            0.5                   0.50                     0                            18941.0              0.0             3.061872              B          MONITOR
+                                    HumidiFi -> TesseraV                  NaN                  NaN          1                  1              18.623495                1.000000           1.000000                      3885.0                         3885.0                        3885                    0.000000          0.000000       -15513.000000                   1            1.0                   0.25                     0                             3885.0              0.0             2.599736              B          MONITOR
+                      GoonFi V2 -> GoonFi V2 -> TesseraV                  NaN                  NaN          1                  1              18.622981                1.000000           0.000000                      -179.0                         -179.0                        -179                    0.000000          0.000000      -102873.000000                   1            2.0                   0.25                     0                             -179.0              0.0             0.967777              C           DEMOTE
+
+=== STARTING TARGETED ROUTE PROBE ===
+
+[1/3] Probing watched route:
+  Watched Route: TesseraV -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 4.53
+  Size: 0.50 SOL
+  Current Route: HumidiFi -> Stabble Stable Swap -> Manifest -> HumidiFi
+  Gross Profit: 31,973
+  Net Est: 31,473
+  Confirmation Success: True
+  Strong Signal: True
+  Very Strong Signal: False
+  Profit Bucket: STRONG
+  Route Similarity Score: 0.0
+
+[2/3] Probing watched route:
+  Watched Route: HumidiFi -> HumidiFi
+  Tier: B | Status: MONITOR
+  Confidence: 5.16
+  Size: 1.00 SOL
+  Current Route: HumidiFi -> SolFi V2 -> Raydium CLMM
+  Gross Profit: 84,487
+  Net Est: 83,987
+  Confirmation Success: True
+  Strong Signal: True
+  Very Strong Signal: True
+  Profit Bucket: VERY_STRONG
+  Route Similarity Score: 0.333
+
+[3/3] Probing watched route:
+  Watched Route: ZeroFi -> HumidiFi
+  Tier: B | Status: MONITOR
+  Confidence: 5.15
+  Size: 0.50 SOL
+  Current Route: BisonFi -> Stabble Stable Swap -> Manifest -> HumidiFi
+  Gross Profit: 12,132
+  Net Est: 11,632
+  Confirmation Success: True
+  Strong Signal: False
+  Very Strong Signal: False
+  Profit Bucket: WEAK_POSITIVE
+  Route Similarity Score: 0.2
+
+=== DONE ===
+Saved: data/confirmation_results.parquet
+Saved: data/confirmation_results.csv
+
+Latest confirmation results:
+                   timestamp_utc    watched_route_pair watched_tier watched_status  watched_confidence_score_v2  route_label_exact_match  route_label_similarity_score  confirmation_success  strong_signal  very_strong_signal profit_bucket  size_sol  initial_amount_lamports  sol_back_lamports  gross_profit_lamports  net_estimated_lamports  survived_positive  net_estimated_positive                         forward_route_label      reverse_route_label                                      current_route_pair
+2026-03-30T16:00:05.065572+00:00 TesseraV -> GoonFi V2            A         RETEST                     4.529868                    False                         0.000                  True           True               False        STRONG       0.5                500000000          500031973                  31973                   31473               True                    True HumidiFi -> Stabble Stable Swap -> Manifest                 HumidiFi HumidiFi -> Stabble Stable Swap -> Manifest -> HumidiFi
+2026-03-30T16:00:07.433776+00:00  HumidiFi -> HumidiFi            B        MONITOR                     5.159309                    False                         0.333                  True           True                True   VERY_STRONG       1.0               1000000000         1000084487                  84487                   83987               True                    True                                    HumidiFi SolFi V2 -> Raydium CLMM                    HumidiFi -> SolFi V2 -> Raydium CLMM
+2026-03-30T16:00:09.671308+00:00    ZeroFi -> HumidiFi            B        MONITOR                     5.152686                    False                         0.200                  True          False               False WEAK_POSITIVE       0.5                500000000          500012132                  12132                   11632               True                    True  BisonFi -> Stabble Stable Swap -> Manifest                 HumidiFi  BisonFi -> Stabble Stable Swap -> Manifest -> HumidiFi
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+=== CONFIRMATION SUMMARY BUILT ===
+Saved: data/confirmation_summary.parquet
+Saved: data/confirmation_summary.csv
+
+Latest confirmation summary:
+             watched_route_pair  confirmation_probe_count latest_watched_tier latest_watched_status  latest_watched_confidence_score_v2             latest_timestamp_utc  confirmation_success_rate  strong_signal_rate  very_strong_signal_rate  avg_confirmed_net_lamports  max_confirmed_net_lamports  min_confirmed_net_lamports  std_confirmed_net_lamports  avg_gross_profit_lamports  max_gross_profit_lamports  avg_route_similarity_score  exact_route_match_rate  avg_probe_size_sol                               latest_current_route_pair                  latest_forward_route_label latest_reverse_route_label  latest_net_estimated_lamports latest_profit_bucket  latest_confirmation_success  latest_strong_signal  latest_very_strong_signal  persistence_score confirmation_tier
+           HumidiFi -> HumidiFi                         3                   B               MONITOR                            5.159309 2026-03-30 16:00:07.433776+00:00                     1.0000              1.0000                   0.3333                     63876.0                     83987.0                     51293.0                    17599.08                    64376.0                    84487.0                      0.1110                     0.0                 1.0                    HumidiFi -> SolFi V2 -> Raydium CLMM                                    HumidiFi   SolFi V2 -> Raydium CLMM                          83987          VERY_STRONG                         True                  True                       True              6.722       CONFIRMED_A
+          TesseraV -> GoonFi V2                         5                   A                RETEST                            4.529868 2026-03-30 16:00:05.065572+00:00                     0.8000              0.6000                   0.0000                     32675.0                     60758.0                      5301.0                    19885.20                    33175.0                    61258.0                      0.2500                     0.0                 0.5 HumidiFi -> Stabble Stable Swap -> Manifest -> HumidiFi HumidiFi -> Stabble Stable Swap -> Manifest                   HumidiFi                          31473               STRONG                         True                  True                      False              4.504       CONFIRMED_A
+          HumidiFi -> GoonFi V2                         3                   A                RETEST                            3.575571 2026-03-30 13:04:23.521727+00:00                     0.6667              0.6667                   0.0000                    100879.0                    230121.0                     27323.0                   112282.92                   101379.0                   230621.0                      0.4165                     0.0                 0.5                                   TaurusFi -> GoonFi V2                                    TaurusFi                  GoonFi V2                          45193               STRONG                         True                  True                      False              5.750       CONFIRMED_B
+             ZeroFi -> HumidiFi                         2                   B               MONITOR                            5.152686 2026-03-30 16:00:09.671308+00:00                     1.0000              0.5000                   0.5000                     49099.0                     86566.0                     11632.0                    52986.34                    49599.0                    87066.0                      0.2250                     0.0                 0.5  BisonFi -> Stabble Stable Swap -> Manifest -> HumidiFi  BisonFi -> Stabble Stable Swap -> Manifest                   HumidiFi                          11632        WEAK_POSITIVE                         True                 False                      False              5.707       CONFIRMED_B
+GoonFi V2 -> AlphaQ -> HumidiFi                         2                   B               MONITOR                            5.076094 2026-03-30 12:49:47.545090+00:00                     0.5000              0.5000                   0.5000                    102968.5                    118293.0                     87644.0                    21672.12                   103468.5                   118793.0                      0.2500                     0.0                 2.0                                     BisonFi -> HumidiFi                                     BisonFi                   HumidiFi                         118293          VERY_STRONG                         True                  True                       True              5.250       CONFIRMED_C
+================================================================================
+SOL ARB PIPELINE START
+UTC Start Time: 2026-03-30T16:00:01.717152+00:00
+================================================================================
+
+================================================================================
+STARTING: Build Decision Features
+SCRIPT: src/build_decision_features.py
+================================================================================
+
+✅ SUCCESS: Build Decision Features
+
+================================================================================
+STARTING: Probe Routes
+SCRIPT: src/probe_routes.py
+================================================================================
+
+✅ SUCCESS: Probe Routes
+
+================================================================================
+STARTING: Build Confirmation Summary
+SCRIPT: src/build_confirmation_summary.py
+================================================================================
+
+✅ SUCCESS: Build Confirmation Summary
+
+================================================================================
+PIPELINE SUMMARY
+================================================================================
+Build Decision Features: SUCCESS
+Probe Routes: SUCCESS
+Build Confirmation Summary: SUCCESS
+--------------------------------------------------------------------------------
+UTC End Time: 2026-03-30T16:00:13.074241+00:00
+Duration: 0:00:11.357089
+================================================================================
+PIPELINE COMPLETE
+
+Done.
+Saved: data/decision_features.parquet
+Saved: data/decision_features.csv
+Saved: data/route_watchlist.parquet
+Saved: data/route_watchlist.csv
+
+Top 20 decision features:
+                                              route_pair  forward_route_label  reverse_route_label  obs_count  unique_scan_count  hours_since_last_seen  survived_positive_rate  net_positive_rate  avg_net_estimated_lamports  median_net_estimated_lamports  max_net_estimated_lamports  std_net_estimated_lamports  cv_net_estimated  avg_decay_lamports  sizes_tested_count  best_size_sol  size_robustness_score  recent_24h_obs_count  recent_avg_net_estimated_lamports  net_trend_delta  confidence_score_v2 watchlist_tier candidate_status
+                                    HumidiFi -> HumidiFi                  NaN                  NaN          3                  3               0.042660                1.000000           1.000000                70616.000000                   70616.000000                       81701                13378.106181          0.189449       -17480.666667                   2            1.0                   0.50                     0                       70616.000000              0.0             5.715028              A           RETEST
+                                   TesseraV -> GoonFi V2                  NaN                  NaN          4                  4               0.043212                1.000000           1.000000                33260.000000                   33260.000000                       52476                18916.585809          0.568749        20907.500000                   2            0.5                   0.50                     0                       33260.000000              0.0             4.813668              A           RETEST
+                                   HumidiFi -> GoonFi V2                  NaN                  NaN          4                  4               0.054249                0.750000           0.750000                40037.250000                   40037.250000                       85557                40274.390783          1.005923        13712.000000                   3            1.0                   0.75                     0                       40037.250000              0.0             4.747960              A           RETEST
+                                    TesseraV -> HumidiFi                  NaN                  NaN          3                  3               0.042120                0.666667           0.666667                25413.666667                   25413.666667                       53403                28738.196348          1.130817       -18082.666667                   3            0.5                   0.75                     0                       25413.666667              0.0             3.701238              A           RETEST
+                                      ZeroFi -> HumidiFi                  NaN                  NaN          2                  2               3.988163                1.000000           1.000000                92987.500000                   92987.500000                      140664                67424.752906          0.725095        13950.000000                   2            0.5                   0.50                     0                       92987.500000              0.0             5.111005              B          MONITOR
+                         GoonFi V2 -> AlphaQ -> HumidiFi                  NaN                  NaN          2                  2              19.611810                1.000000           1.000000               103704.500000                  103704.500000                      106355                 3748.373047          0.036145        -5945.500000                   1            2.0                   0.25                     0                      103704.500000              0.0             4.886823              B          MONITOR
+                                     GoonFi V2 -> Scorch                  NaN                  NaN          1                  1               3.987630                1.000000           1.000000               169500.000000                  169500.000000                      169500                    0.000000          0.000000      -111022.000000                   1            2.0                   0.25                     0                      169500.000000              0.0             4.383849              B          MONITOR
+                                     ZeroFi -> GoonFi V2                  NaN                  NaN          1                  1               3.993397                1.000000           1.000000               183832.000000                  183832.000000                      183832                    0.000000          0.000000       -51070.000000                   1            2.0                   0.25                     0                      183832.000000              0.0             4.383608              B          MONITOR
+                       HumidiFi -> AlphaQ -> PancakeSwap                  NaN                  NaN          1                  1               3.999768                1.000000           1.000000               110241.000000                  110241.000000                      110241                    0.000000          0.000000        78712.000000                   1            1.0                   0.25                     0                      110241.000000              0.0             4.383343              B          MONITOR
+                          HumidiFi -> SolFi V2 -> Scorch                  NaN                  NaN          1                  1               0.053708                1.000000           1.000000                59500.000000                   59500.000000                       59500                    0.000000          0.000000      -164947.000000                   1            2.0                   0.25                     0                       59500.000000              0.0             4.345262              B          MONITOR
+Scorch -> Manifest -> Manifest -> Aquifer -> PancakeSwap                  NaN                  NaN          1                  1               3.994469                1.000000           1.000000                23765.000000                   23765.000000                       23765                    0.000000          0.000000       -13987.000000                   1            0.5                   0.25                     0                       23765.000000              0.0             3.935599              B          MONITOR
+                          Scorch -> SolFi V2 -> TesseraV                  NaN                  NaN          1                  1               4.000380                1.000000           1.000000                14848.000000                   14848.000000                       14848                    0.000000          0.000000         1554.000000                   1            0.5                   0.25                     0                       14848.000000              0.0             3.871917              B          MONITOR
+                        GoonFi V2 -> Aquifer -> HumidiFi                  NaN                  NaN          1                  1               7.987467                1.000000           1.000000                41641.000000                   41641.000000                       41641                    0.000000          0.000000       -40609.000000                   1            2.0                   0.25                     0                       41641.000000              0.0             3.862444              B          MONITOR
+                                   GoonFi V2 -> HumidiFi                  NaN                  NaN          1                  1               0.048996                1.000000           1.000000                20117.000000                   20117.000000                       20117                    0.000000          0.000000        24005.000000                   1            0.5                   0.25                     0                       20117.000000              0.0             3.771953              B          MONITOR
+                         HumidiFi -> AlphaQ -> GoonFi V2                  NaN                  NaN          1                  1              19.612322                1.000000           1.000000                47572.000000                   47572.000000                       47572                    0.000000          0.000000       -51040.000000                   1            1.0                   0.25                     0                       47572.000000              0.0             3.397840              B          MONITOR
+                                   HumidiFi -> Whirlpool                  NaN                  NaN          1                  1              19.624336                1.000000           1.000000                23927.000000                   23927.000000                       23927                    0.000000          0.000000       -11186.000000                   1            0.5                   0.25                     0                       23927.000000              0.0             3.346044              B          MONITOR
+                                     HumidiFi -> BisonFi                  NaN                  NaN          1                  1               3.999204                1.000000           1.000000                22701.000000                   22701.000000                       22701                    0.000000          0.000000      -139571.000000                   1            2.0                   0.25                     0                       22701.000000              0.0             3.177901              B          MONITOR
+                        BisonFi -> GoonFi V2 -> HumidiFi                  NaN                  NaN          1                  1              19.618606                1.000000           1.000000                15138.000000                   15138.000000                       15138                    0.000000          0.000000         6359.000000                   1            0.5                   0.25                     0                       15138.000000              0.0             3.135208              B          MONITOR
+         HumidiFi -> GoonFi V2 -> GoonFi V2 -> GoonFi V2                  NaN                  NaN          2                  2               7.994353                1.000000           0.500000                18941.000000                   18941.000000                       38193                27226.439503          1.437434         1391.500000                   2            0.5                   0.50                     0                       18941.000000              0.0             3.020191              B          MONITOR
+                                    HumidiFi -> TesseraV                  NaN                  NaN          1                  1              19.623821                1.000000           1.000000                 3885.000000                    3885.000000                        3885                    0.000000          0.000000       -15513.000000                   1            1.0                   0.25                     0                        3885.000000              0.0             2.558056              B          MONITOR
+
+=== STARTING TARGETED ROUTE PROBE ===
+
+[1/3] Probing watched route:
+  Watched Route: HumidiFi -> HumidiFi
+  Tier: A | Status: RETEST
+  Confidence: 5.72
+  Size: 1.00 SOL
+  Current Route: BisonFi -> HumidiFi
+  Gross Profit: 185,932
+  Net Est: 185,432
+  Confirmation Success: True
+  Strong Signal: True
+  Very Strong Signal: True
+  Profit Bucket: VERY_STRONG
+  Route Similarity Score: 0.5
+
+[2/3] Probing watched route:
+  Watched Route: TesseraV -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 4.81
+  Size: 0.50 SOL
+  Current Route: GoonFi V2 -> SolFi V2 -> Woofi
+  Gross Profit: 93,897
+  Net Est: 93,397
+  Confirmation Success: False
+  Strong Signal: True
+  Very Strong Signal: True
+  Profit Bucket: VERY_STRONG
+  Route Similarity Score: 0.25
+
+[3/3] Probing watched route:
+  Watched Route: HumidiFi -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 4.75
+  Size: 1.00 SOL
+  Current Route: GoonFi V2 -> SolFi V2 -> Woofi
+  Gross Profit: 137,476
+  Net Est: 136,976
+  Confirmation Success: False
+  Strong Signal: True
+  Very Strong Signal: True
+  Profit Bucket: VERY_STRONG
+  Route Similarity Score: 0.25
+
+
+=== DONE ===
+Saved: data/confirmation_results.parquet
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+=== CONFIRMATION SUMMARY BUILT ===
+Saved: data/confirmation_summary.parquet
+Saved: data/confirmation_summary.csv
+
+Latest confirmation summary:
+             watched_route_pair  confirmation_probe_count latest_watched_tier latest_watched_status  latest_watched_confidence_score_v2             latest_timestamp_utc  confirmation_success_rate  strong_signal_rate  very_strong_signal_rate  avg_confirmed_net_lamports  max_confirmed_net_lamports  min_confirmed_net_lamports  std_confirmed_net_lamports  avg_gross_profit_lamports  max_gross_profit_lamports  avg_route_similarity_score  exact_route_match_rate  avg_probe_size_sol      latest_current_route_pair latest_forward_route_label latest_reverse_route_label  latest_net_estimated_lamports latest_profit_bucket  latest_confirmation_success  latest_strong_signal  latest_very_strong_signal  persistence_score confirmation_tier
+           HumidiFi -> HumidiFi                         5                   A                RETEST                            5.715028 2026-03-30 17:00:06.693408+00:00                     0.8000              0.8000                   0.4000                    71312.00                    185432.0                    -20500.0                    74562.31                   71812.00                   185932.0                      0.1666                  0.0000               1.000            BisonFi -> HumidiFi                    BisonFi                   HumidiFi                         185432          VERY_STRONG                         True                  True                       True              5.993       CONFIRMED_A
+             ZeroFi -> HumidiFi                         3                   B               MONITOR                            5.152686 2026-03-30 16:52:43.529152+00:00                     0.6667              0.6667                   0.6667                    59278.67                     86566.0                     11632.0                    41408.37                   59778.67                    87066.0                      0.2610                  0.0000               0.500           SolFi V2 -> HumidiFi                   SolFi V2                   HumidiFi                          79638          VERY_STRONG                        False                  True                       True              5.447       CONFIRMED_B
+          TesseraV -> GoonFi V2                         7                   A                RETEST                            4.813668 2026-03-30 17:00:09.223016+00:00                     0.7143              0.7143                   0.1429                    40483.86                     93397.0                      5301.0                    28515.26                   40983.86                    93897.0                      0.3750                  0.1429               0.500 GoonFi V2 -> SolFi V2 -> Woofi      GoonFi V2 -> SolFi V2                      Woofi                          93397          VERY_STRONG                        False                  True                       True              4.899       CONFIRMED_B
+          HumidiFi -> GoonFi V2                         4                   A                RETEST                            4.747960 2026-03-30 17:00:11.498905+00:00                     0.5000              0.7500                   0.2500                   109903.25                    230121.0                     27323.0                    93438.31                  110403.25                   230621.0                      0.3610                  0.0000               0.625 GoonFi V2 -> SolFi V2 -> Woofi      GoonFi V2 -> SolFi V2                      Woofi                         136976          VERY_STRONG                        False                  True                       True              5.611       CONFIRMED_C
+GoonFi V2 -> AlphaQ -> HumidiFi                         2                   B               MONITOR                            5.076094 2026-03-30 12:49:47.545090+00:00                     0.5000              0.5000                   0.5000                   102968.50                    118293.0                     87644.0                    21672.12                  103468.50                   118793.0                      0.2500                  0.0000               2.000            BisonFi -> HumidiFi                    BisonFi                   HumidiFi                         118293          VERY_STRONG                         True                  True                       True              5.250       CONFIRMED_C
+================================================================================
+SOL ARB PIPELINE START
+UTC Start Time: 2026-03-30T17:00:01.469678+00:00
+================================================================================
+
+================================================================================
+STARTING: Build Decision Features
+SCRIPT: src/build_decision_features.py
+================================================================================
+
+✅ SUCCESS: Build Decision Features
+
+================================================================================
+STARTING: Probe Routes
+SCRIPT: src/probe_routes.py
+================================================================================
+
+✅ SUCCESS: Probe Routes
+
+================================================================================
+STARTING: Build Confirmation Summary
+SCRIPT: src/build_confirmation_summary.py
+================================================================================
+
+✅ SUCCESS: Build Confirmation Summary
+
+================================================================================
+PIPELINE SUMMARY
+================================================================================
+Build Decision Features: SUCCESS
+Probe Routes: SUCCESS
+Build Confirmation Summary: SUCCESS
+--------------------------------------------------------------------------------
+UTC End Time: 2026-03-30T17:00:14.805503+00:00
+Duration: 0:00:13.335825
+================================================================================
+PIPELINE COMPLETE
+
+Done.
+Saved: data/decision_features.parquet
+Saved: data/decision_features.csv
+Saved: data/route_watchlist.parquet
+Saved: data/route_watchlist.csv
+
+Top 20 decision features:
+                                              route_pair  forward_route_label  reverse_route_label  obs_count  unique_scan_count  hours_since_last_seen  survived_positive_rate  net_positive_rate  avg_net_estimated_lamports  median_net_estimated_lamports  max_net_estimated_lamports  std_net_estimated_lamports  cv_net_estimated  avg_decay_lamports  sizes_tested_count  best_size_sol  size_robustness_score  recent_24h_obs_count  recent_avg_net_estimated_lamports  net_trend_delta  confidence_score_v2 watchlist_tier candidate_status
+                                    HumidiFi -> HumidiFi                  NaN                  NaN          3                  3               1.042417                1.000000           1.000000                70616.000000                   70616.000000                       81701                13378.106181          0.189449       -1.748067e+04                   2            1.0                   0.50                     0                       70616.000000              0.0             5.673371              A           RETEST
+                                   TesseraV -> GoonFi V2                  NaN                  NaN          4                  4               1.042969                1.000000           1.000000                33260.000000                   33260.000000                       52476                18916.585809          0.568749        2.090750e+04                   2            0.5                   0.50                     0                       33260.000000              0.0             4.772011              A           RETEST
+                                   HumidiFi -> GoonFi V2                  NaN                  NaN          4                  4               1.054006                0.750000           0.750000                40037.250000                   40037.250000                       85557                40274.390783          1.005923        1.371200e+04                   3            1.0                   0.75                     0                       40037.250000              0.0             4.706303              A           RETEST
+                                    TesseraV -> HumidiFi                  NaN                  NaN          3                  3               1.041877                0.666667           0.666667                25413.666667                   25413.666667                       53403                28738.196348          1.130817       -1.808267e+04                   3            0.5                   0.75                     0                       25413.666667              0.0             3.659581              A           RETEST
+                           GoonFi V2 -> AlphaQ -> Scorch                  NaN                  NaN          1                  1               0.992544                1.000000           1.000000               169500.000000                  169500.000000                      169500                    0.000000          0.000000        8.431000e+03                   1            2.0                   0.25                     0                      169500.000000              0.0             5.340024              B          MONITOR
+                                      GoonFi V2 -> Woofi                  NaN                  NaN          1                  1               0.998412                1.000000           1.000000               105299.000000                  105299.000000                      105299                    0.000000          0.000000       -8.794000e+03                   1            2.0                   0.25                     0                      105299.000000              0.0             5.332519              B          MONITOR
+                          GoonFi V2 -> SolFi V2 -> Woofi                  NaN                  NaN          1                  1               0.999048                1.000000           1.000000               137641.000000                  137641.000000                      137641                    0.000000          0.000000       -1.687000e+04                   1            1.0                   0.25                     0                      137641.000000              0.0             5.170973              B          MONITOR
+                                      ZeroFi -> HumidiFi                  NaN                  NaN          2                  2               4.987920                1.000000           1.000000                92987.500000                   92987.500000                      140664                67424.752906          0.725095        1.395000e+04                   2            0.5                   0.50                     0                       92987.500000              0.0             5.069349              B          MONITOR
+                         GoonFi V2 -> AlphaQ -> HumidiFi                  NaN                  NaN          2                  2              20.611567                1.000000           1.000000               103704.500000                  103704.500000                      106355                 3748.373047          0.036145       -5.945500e+03                   1            2.0                   0.25                     0                      103704.500000              0.0             4.845166              B          MONITOR
+                                      HumidiFi -> Scorch                  NaN                  NaN          1                  1               0.986714                1.000000           1.000000               109500.000000                  109500.000000                      109500                    0.000000          0.000000       -2.910743e+06                   1            2.0                   0.25                     0                      109500.000000              0.0             4.508887              B          MONITOR
+                                   GoonFi V2 -> TaurusFi                  NaN                  NaN          1                  1               0.987265                1.000000           1.000000               282485.000000                  282485.000000                      282485                    0.000000          0.000000        2.635700e+05                   1            1.0                   0.25                     0                      282485.000000              0.0             4.508864              B          MONITOR
+                    SolFi V2 -> Manifest -> Meteora DLMM                  NaN                  NaN          1                  1               0.999732                1.000000           1.000000                89852.000000                   89852.000000                       89852                    0.000000          0.000000       -8.443400e+04                   1            0.5                   0.25                     0                       89852.000000              0.0             4.457605              B          MONITOR
+                            Scorch -> AlphaQ -> DefiTuna                  NaN                  NaN          1                  1               0.993103                1.000000           1.000000                33434.000000                   33434.000000                       33434                    0.000000          0.000000        1.672900e+04                   1            1.0                   0.25                     0                       33434.000000              0.0             4.344231              B          MONITOR
+                                     GoonFi V2 -> Scorch                  NaN                  NaN          1                  1               4.987387                1.000000           1.000000               169500.000000                  169500.000000                      169500                    0.000000          0.000000       -1.110220e+05                   1            2.0                   0.25                     0                      169500.000000              0.0             4.342192              B          MONITOR
+                                     ZeroFi -> GoonFi V2                  NaN                  NaN          1                  1               4.993154                1.000000           1.000000               183832.000000                  183832.000000                      183832                    0.000000          0.000000       -5.107000e+04                   1            2.0                   0.25                     0                      183832.000000              0.0             4.341952              B          MONITOR
+                       HumidiFi -> AlphaQ -> PancakeSwap                  NaN                  NaN          1                  1               4.999525                1.000000           1.000000               110241.000000                  110241.000000                      110241                    0.000000          0.000000        7.871200e+04                   1            1.0                   0.25                     0                      110241.000000              0.0             4.341686              B          MONITOR
+                          HumidiFi -> SolFi V2 -> Scorch                  NaN                  NaN          1                  1               1.053464                1.000000           1.000000                59500.000000                   59500.000000                       59500                    0.000000          0.000000       -1.649470e+05                   1            2.0                   0.25                     0                       59500.000000              0.0             4.303606              B          MONITOR
+Scorch -> Manifest -> Manifest -> Aquifer -> PancakeSwap                  NaN                  NaN          1                  1               4.994226                1.000000           1.000000                23765.000000                   23765.000000                       23765                    0.000000          0.000000       -1.398700e+04                   1            0.5                   0.25                     0                       23765.000000              0.0             3.893942              B          MONITOR
+                          Scorch -> SolFi V2 -> TesseraV                  NaN                  NaN          1                  1               5.000137                1.000000           1.000000                14848.000000                   14848.000000                       14848                    0.000000          0.000000        1.554000e+03                   1            0.5                   0.25                     0                       14848.000000              0.0             3.830261              B          MONITOR
+                        GoonFi V2 -> Aquifer -> HumidiFi                  NaN                  NaN          1                  1               8.987224                1.000000           1.000000                41641.000000                   41641.000000                       41641                    0.000000          0.000000       -4.060900e+04                   1            2.0                   0.25                     0                       41641.000000              0.0             3.820787              B          MONITOR
+
+=== STARTING TARGETED ROUTE PROBE ===
+
+[1/3] Probing watched route:
+  Watched Route: HumidiFi -> HumidiFi
+  Tier: A | Status: RETEST
+  Confidence: 5.67
+  Size: 1.00 SOL
+  Current Route: Scorch -> HumidiFi
+  Gross Profit: 69,848
+  Net Est: 69,348
+  Confirmation Success: True
+  Strong Signal: True
+  Very Strong Signal: False
+  Profit Bucket: STRONG
+  Route Similarity Score: 0.5
+
+[2/3] Probing watched route:
+  Watched Route: TesseraV -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 4.77
+  Size: 0.50 SOL
+  Current Route: GoonFi V2 -> BisonFi
+  Gross Profit: 15,465
+  Net Est: 14,965
+  Confirmation Success: False
+  Strong Signal: False
+  Very Strong Signal: False
+  Profit Bucket: WEAK_POSITIVE
+  Route Similarity Score: 0.333
+
+[3/3] Probing watched route:
+  Watched Route: HumidiFi -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 4.71
+  Size: 1.00 SOL
+  Current Route: HumidiFi -> Manifest -> ZeroFi -> HumidiFi
+  Gross Profit: 64,950
+  Net Est: 64,450
+  Confirmation Success: False
+  Strong Signal: True
+  Very Strong Signal: False
+  Profit Bucket: STRONG
+  Route Similarity Score: 0.25
+
+
+=== DONE ===
+Saved: data/confirmation_results.parquet
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+=== CONFIRMATION SUMMARY BUILT ===
+Saved: data/confirmation_summary.parquet
+Saved: data/confirmation_summary.csv
+
+Latest confirmation summary:
+             watched_route_pair  confirmation_probe_count latest_watched_tier latest_watched_status  latest_watched_confidence_score_v2             latest_timestamp_utc  confirmation_success_rate  strong_signal_rate  very_strong_signal_rate  avg_confirmed_net_lamports  max_confirmed_net_lamports  min_confirmed_net_lamports  std_confirmed_net_lamports  avg_gross_profit_lamports  max_gross_profit_lamports  avg_route_similarity_score  exact_route_match_rate  avg_probe_size_sol                  latest_current_route_pair latest_forward_route_label     latest_reverse_route_label  latest_net_estimated_lamports latest_profit_bucket  latest_confirmation_success  latest_strong_signal  latest_very_strong_signal  persistence_score confirmation_tier
+           HumidiFi -> HumidiFi                         7                   A                RETEST                            5.673371 2026-03-30 18:00:05.846165+00:00                     0.7143              0.8571                   0.4286                    73407.14                    185432.0                    -20500.0                    61220.70                   73907.14                   185932.0                      0.2380                  0.0000                1.00                         Scorch -> HumidiFi                     Scorch                       HumidiFi                          69348               STRONG                         True                  True                      False              5.992       CONFIRMED_B
+             ZeroFi -> HumidiFi                         3                   B               MONITOR                            5.152686 2026-03-30 16:52:43.529152+00:00                     0.6667              0.6667                   0.6667                    59278.67                     86566.0                     11632.0                    41408.37                   59778.67                    87066.0                      0.2610                  0.0000                0.50                       SolFi V2 -> HumidiFi                   SolFi V2                       HumidiFi                          79638          VERY_STRONG                        False                  True                       True              5.447       CONFIRMED_B
+          HumidiFi -> GoonFi V2                         6                   A                RETEST                            4.706303 2026-03-30 18:00:10.407649+00:00                     0.5000              0.8333                   0.1667                    90136.67                    230121.0                     27323.0                    79074.93                   90636.67                   230621.0                      0.4666                  0.0000                0.75 HumidiFi -> Manifest -> ZeroFi -> HumidiFi                   HumidiFi Manifest -> ZeroFi -> HumidiFi                          64450               STRONG                        False                  True                      False              5.603       CONFIRMED_C
+GoonFi V2 -> AlphaQ -> HumidiFi                         2                   B               MONITOR                            5.076094 2026-03-30 12:49:47.545090+00:00                     0.5000              0.5000                   0.5000                   102968.50                    118293.0                     87644.0                    21672.12                  103468.50                   118793.0                      0.2500                  0.0000                2.00                        BisonFi -> HumidiFi                    BisonFi                       HumidiFi                         118293          VERY_STRONG                         True                  True                       True              5.250       CONFIRMED_C
+          TesseraV -> GoonFi V2                         9                   A                RETEST                            4.772011 2026-03-30 18:00:08.158465+00:00                     0.5556              0.6667                   0.1111                    37210.33                     93397.0                      5301.0                    26098.46                   37710.33                    93897.0                      0.3229                  0.1111                0.50                       GoonFi V2 -> BisonFi                  GoonFi V2                        BisonFi                          14965        WEAK_POSITIVE                        False                 False                      False              4.178       CONFIRMED_C
+================================================================================
+SOL ARB PIPELINE START
+UTC Start Time: 2026-03-30T18:00:01.948971+00:00
+================================================================================
+
+================================================================================
+STARTING: Build Decision Features
+SCRIPT: src/build_decision_features.py
+================================================================================
+
+✅ SUCCESS: Build Decision Features
+
+================================================================================
+STARTING: Probe Routes
+SCRIPT: src/probe_routes.py
+================================================================================
+
+✅ SUCCESS: Probe Routes
+
+================================================================================
+STARTING: Build Confirmation Summary
+SCRIPT: src/build_confirmation_summary.py
+================================================================================
+
+✅ SUCCESS: Build Confirmation Summary
+
+================================================================================
+PIPELINE SUMMARY
+================================================================================
+Build Decision Features: SUCCESS
+Probe Routes: SUCCESS
+Build Confirmation Summary: SUCCESS
+--------------------------------------------------------------------------------
+UTC End Time: 2026-03-30T18:00:13.681897+00:00
+Duration: 0:00:11.732926
+================================================================================
+PIPELINE COMPLETE
+
+Done.
+Saved: data/decision_features.parquet
+Saved: data/decision_features.csv
+Saved: data/route_watchlist.parquet
+Saved: data/route_watchlist.csv
+
+Top 20 decision features:
+                                            route_pair  forward_route_label  reverse_route_label  obs_count  unique_scan_count  hours_since_last_seen  survived_positive_rate  net_positive_rate  avg_net_estimated_lamports  median_net_estimated_lamports  max_net_estimated_lamports  std_net_estimated_lamports  cv_net_estimated  avg_decay_lamports  sizes_tested_count  best_size_sol  size_robustness_score  recent_24h_obs_count  recent_avg_net_estimated_lamports  net_trend_delta  confidence_score_v2 watchlist_tier candidate_status
+                                  HumidiFi -> HumidiFi                  NaN                  NaN          3                  3               2.042525                1.000000           1.000000                70616.000000                   70616.000000                       81701                13378.106181          0.189449       -1.748067e+04                   2            1.0                   0.50                     0                       70616.000000              0.0             5.631700              A           RETEST
+                                 TesseraV -> GoonFi V2                  NaN                  NaN          5                  5               0.414307                1.000000           1.000000                47106.600000                   47106.600000                      102493                35028.839144          0.743608        2.182840e+04                   2            0.5                   0.50                     0                       47106.600000              0.0             5.401661              A           RETEST
+                                 HumidiFi -> GoonFi V2                  NaN                  NaN          4                  4               2.054114                0.750000           0.750000                40037.250000                   40037.250000                       85557                40274.390783          1.005923        1.371200e+04                   3            1.0                   0.75                     0                       40037.250000              0.0             4.664632              A           RETEST
+                                  TesseraV -> HumidiFi                  NaN                  NaN          3                  3               2.041985                0.666667           0.666667                25413.666667                   25413.666667                       53403                28738.196348          1.130817       -1.808267e+04                   3            0.5                   0.75                     0                       25413.666667              0.0             3.617910              A           RETEST
+                     HumidiFi -> Manifest -> Whirlpool                  NaN                  NaN          2                  2               0.425325                1.000000           1.000000               332619.500000                  332619.500000                      449883               165835.632071          0.498575        1.403150e+04                   2            1.0                   0.50                     0                      332619.500000              0.0             5.427717              B          MONITOR
+ZeroFi -> Manifest -> Stabble Stable Swap -> Whirlpool                  NaN                  NaN          1                  1               0.426423                1.000000           1.000000               118308.000000                  118308.000000                      118308                    0.000000          0.000000       -1.017800e+04                   1            0.5                   0.25                     0                      118308.000000              0.0             5.328672              B          MONITOR
+                         GoonFi V2 -> AlphaQ -> Scorch                  NaN                  NaN          1                  1               1.992652                1.000000           1.000000               169500.000000                  169500.000000                      169500                    0.000000          0.000000        8.431000e+03                   1            2.0                   0.25                     0                      169500.000000              0.0             5.298353              B          MONITOR
+                                    GoonFi V2 -> Woofi                  NaN                  NaN          1                  1               1.998520                1.000000           1.000000               105299.000000                  105299.000000                      105299                    0.000000          0.000000       -8.794000e+03                   1            2.0                   0.25                     0                      105299.000000              0.0             5.290848              B          MONITOR
+                               PancakeSwap -> HumidiFi                  NaN                  NaN          1                  1               0.419553                1.000000           1.000000               102377.000000                  102377.000000                      102377                    0.000000          0.000000        1.889400e+04                   1            2.0                   0.25                     0                      102377.000000              0.0             5.154639              B          MONITOR
+                        GoonFi V2 -> SolFi V2 -> Woofi                  NaN                  NaN          1                  1               1.999156                1.000000           1.000000               137641.000000                  137641.000000                      137641                    0.000000          0.000000       -1.687000e+04                   1            1.0                   0.25                     0                      137641.000000              0.0             5.129302              B          MONITOR
+                                    ZeroFi -> HumidiFi                  NaN                  NaN          2                  2               5.988028                1.000000           1.000000                92987.500000                   92987.500000                      140664                67424.752906          0.725095        1.395000e+04                   2            0.5                   0.50                     0                       92987.500000              0.0             5.027678              B          MONITOR
+                       GoonFi V2 -> BisonFi -> BisonFi                  NaN                  NaN          1                  1               0.420088                1.000000           1.000000                40948.000000                   40948.000000                       40948                    0.000000          0.000000       -2.320000e+02                   1            1.0                   0.25                     0                       40948.000000              0.0             4.961036              B          MONITOR
+                       GoonFi V2 -> AlphaQ -> HumidiFi                  NaN                  NaN          2                  2              21.611675                1.000000           1.000000               103704.500000                  103704.500000                      106355                 3748.373047          0.036145       -5.945500e+03                   1            2.0                   0.25                     0                      103704.500000              0.0             4.803495              B          MONITOR
+                         Scorch -> BisonFi -> HumidiFi                  NaN                  NaN          1                  1               0.414847                1.000000           1.000000                43754.000000                   43754.000000                       43754                    0.000000          0.000000       -1.363800e+04                   1            0.5                   0.25                     0                       43754.000000              0.0             4.791345              B          MONITOR
+                                    Scorch -> HumidiFi                  NaN                  NaN          1                  1               0.413775                1.000000           1.000000               197386.000000                  197386.000000                      197386                    0.000000          0.000000        2.039640e+05                   1            2.0                   0.25                     0                      197386.000000              0.0             4.532759              B          MONITOR
+                                    HumidiFi -> Scorch                  NaN                  NaN          1                  1               1.986822                1.000000           1.000000               109500.000000                  109500.000000                      109500                    0.000000          0.000000       -2.910743e+06                   1            2.0                   0.25                     0                      109500.000000              0.0             4.467216              B          MONITOR
+                                 GoonFi V2 -> TaurusFi                  NaN                  NaN          1                  1               1.987373                1.000000           1.000000               282485.000000                  282485.000000                      282485                    0.000000          0.000000        2.635700e+05                   1            1.0                   0.25                     0                      282485.000000              0.0             4.467193              B          MONITOR
+                  SolFi V2 -> Manifest -> Meteora DLMM                  NaN                  NaN          1                  1               1.999839                1.000000           1.000000                89852.000000                   89852.000000                       89852                    0.000000          0.000000       -8.443400e+04                   1            0.5                   0.25                     0                       89852.000000              0.0             4.415933              B          MONITOR
+                          Scorch -> AlphaQ -> DefiTuna                  NaN                  NaN          1                  1               1.993211                1.000000           1.000000                33434.000000                   33434.000000                       33434                    0.000000          0.000000        1.672900e+04                   1            1.0                   0.25                     0                       33434.000000              0.0             4.302560              B          MONITOR
+                                   GoonFi V2 -> Scorch                  NaN                  NaN          1                  1               5.987494                1.000000           1.000000               169500.000000                  169500.000000                      169500                    0.000000          0.000000       -1.110220e+05                   1            2.0                   0.25                     0                      169500.000000              0.0             4.300521              B          MONITOR
+
+=== STARTING TARGETED ROUTE PROBE ===
+
+[1/3] Probing watched route:
+  Watched Route: HumidiFi -> HumidiFi
+  Tier: A | Status: RETEST
+  Confidence: 5.63
+  Size: 1.00 SOL
+  Current Route: Scorch -> Manifest -> SolFi V2 -> HumidiFi
+  Gross Profit: 83,098
+  Net Est: 82,598
+  Confirmation Success: False
+  Strong Signal: True
+  Very Strong Signal: True
+  Profit Bucket: VERY_STRONG
+  Route Similarity Score: 0.25
+
+[2/3] Probing watched route:
+  Watched Route: TesseraV -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 5.40
+  Size: 0.50 SOL
+  Current Route: GoonFi V2 -> SolFi V2 -> HumidiFi
+  Gross Profit: 28,504
+  Net Est: 28,004
+  Confirmation Success: False
+  Strong Signal: True
+  Very Strong Signal: False
+  Profit Bucket: STRONG
+  Route Similarity Score: 0.25
+
+[3/3] Probing watched route:
+  Watched Route: HumidiFi -> GoonFi V2
+  Tier: A | Status: RETEST
+  Confidence: 4.66
+  Size: 1.00 SOL
+  Current Route: GoonFi V2 -> SolFi V2 -> HumidiFi
+  Gross Profit: 19,227
+  Net Est: 18,727
+  Confirmation Success: False
+  Strong Signal: False
+  Very Strong Signal: False
+  Profit Bucket: WEAK_POSITIVE
+  Route Similarity Score: 0.667
+
+
+=== DONE ===
+Saved: data/confirmation_results.parquet
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+/root/sol-arb-scanner/src/build_confirmation_summary.py:19: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  return float(pd.Series(series).fillna(False).astype(bool).mean())
+=== CONFIRMATION SUMMARY BUILT ===
+Saved: data/confirmation_summary.parquet
+Saved: data/confirmation_summary.csv
+
+Latest confirmation summary:
+             watched_route_pair  confirmation_probe_count latest_watched_tier latest_watched_status  latest_watched_confidence_score_v2             latest_timestamp_utc  confirmation_success_rate  strong_signal_rate  very_strong_signal_rate  avg_confirmed_net_lamports  max_confirmed_net_lamports  min_confirmed_net_lamports  std_confirmed_net_lamports  avg_gross_profit_lamports  max_gross_profit_lamports  avg_route_similarity_score  exact_route_match_rate  avg_probe_size_sol                  latest_current_route_pair latest_forward_route_label latest_reverse_route_label  latest_net_estimated_lamports latest_profit_bucket  latest_confirmation_success  latest_strong_signal  latest_very_strong_signal  persistence_score confirmation_tier
+             ZeroFi -> HumidiFi                         3                   B               MONITOR                            5.152686 2026-03-30 16:52:43.529152+00:00                     0.6667              0.6667                   0.6667                    59278.67                     86566.0                     11632.0                    41408.37                   59778.67                    87066.0                      0.2610                  0.0000              0.5000                       SolFi V2 -> HumidiFi                   SolFi V2                   HumidiFi                          79638          VERY_STRONG                        False                  True                       True              5.447       CONFIRMED_B
+           HumidiFi -> HumidiFi                         9                   A                RETEST                            5.631700 2026-03-30 19:00:05.797723+00:00                     0.5556              0.7778                   0.4444                    66931.67                    185432.0                    -20500.0                    57822.08                   67431.67                   185932.0                      0.3240                  0.1111              1.0000 Scorch -> Manifest -> SolFi V2 -> HumidiFi         Scorch -> Manifest       SolFi V2 -> HumidiFi                          82598          VERY_STRONG                        False                  True                       True              5.329       CONFIRMED_C
+GoonFi V2 -> AlphaQ -> HumidiFi                         2                   B               MONITOR                            5.076094 2026-03-30 12:49:47.545090+00:00                     0.5000              0.5000                   0.5000                   102968.50                    118293.0                     87644.0                    21672.12                  103468.50                   118793.0                      0.2500                  0.0000              2.0000                        BisonFi -> HumidiFi                    BisonFi                   HumidiFi                         118293          VERY_STRONG                         True                  True                       True              5.250       CONFIRMED_C
+          HumidiFi -> GoonFi V2                         8                   A                RETEST                            4.664632 2026-03-30 19:00:10.401729+00:00                     0.3750              0.7500                   0.2500                    79449.62                    230121.0                     18727.0                    71362.55                   79949.62                   230621.0                      0.4761                  0.0000              0.8125          GoonFi V2 -> SolFi V2 -> HumidiFi      GoonFi V2 -> SolFi V2                   HumidiFi                          18727        WEAK_POSITIVE                        False                 False                      False              4.940       CONFIRMED_C
+          TesseraV -> GoonFi V2                        11                   A                RETEST                            5.401661 2026-03-30 19:00:08.138232+00:00                     0.4545              0.7273                   0.0909                    34999.82                     93397.0                      5301.0                    23892.12                   35499.82                    93897.0                      0.3166                  0.0909              0.5000          GoonFi V2 -> SolFi V2 -> HumidiFi      GoonFi V2 -> SolFi V2                   HumidiFi                          28004               STRONG                        False                  True                      False              3.926       CONFIRMED_C
+================================================================================
+SOL ARB PIPELINE START
+UTC Start Time: 2026-03-30T19:00:02.127348+00:00
+================================================================================
+
+================================================================================
+STARTING: Build Decision Features
+SCRIPT: src/build_decision_features.py
+================================================================================
+
+✅ SUCCESS: Build Decision Features
+
+================================================================================
+STARTING: Probe Routes
+SCRIPT: src/probe_routes.py
+================================================================================
+
+✅ SUCCESS: Probe Routes
+
+================================================================================
+STARTING: Build Confirmation Summary
+SCRIPT: src/build_confirmation_summary.py
+================================================================================
+
+✅ SUCCESS: Build Confirmation Summary
+
+================================================================================
+PIPELINE SUMMARY
+================================================================================
+Build Decision Features: SUCCESS
+Probe Routes: SUCCESS
+Build Confirmation Summary: SUCCESS
+--------------------------------------------------------------------------------
+UTC End Time: 2026-03-30T19:00:13.860810+00:00
+Duration: 0:00:11.733462
+================================================================================
+PIPELINE COMPLETE
